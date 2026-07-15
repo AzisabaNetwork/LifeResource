@@ -1,0 +1,9 @@
+name: LifeResource
+description: $description
+version: '${version}'
+main: net.azisaba.lifeResource.LifeResource
+api-version: '1.21.11'
+authors: [Azisaba Network]
+website: https://github.com/AzisabaNetwork/LifeResource
+depend:
+  - MythicMobs
