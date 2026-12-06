@@ -1,0 +1,12 @@
+# Each reward's chance is its weight divided by the total weight.
+# Supported types: mythic (MythicMobs item ID), vanilla (Minecraft material).
+# Restart the server after editing this file.
+boxes:
+  Yunknownopenbox:
+    rewards:
+      - {type: mythic, item: sigencustomticketA, amount: 1, weight: 11}
+      - {type: mythic, item: sigencustomticketB, amount: 1, weight: 11}
+      - {type: mythic, item: sigencustomticketC, amount: 1, weight: 11}
+      - {type: mythic, item: sigencustomticketD, amount: 1, weight: 11}
+      - {type: vanilla, item: NETHER_STAR, amount: 1, weight: 4}
+      - {type: mythic, item: weaponboxaxe, amount: 1, weight: 1}

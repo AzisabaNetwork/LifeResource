@@ -19,6 +19,8 @@ public final class LifeResource extends JavaPlugin {
 
     @Override
     public void onEnable() {
+        saveDefaultConfig();
+        Yunknownopenbox.load(getConfig());
         this.getLogger().info("LifeResource has been enabled.");
         this.getServer().getPluginManager().registerEvents(new ItemListener(), this);
     }
